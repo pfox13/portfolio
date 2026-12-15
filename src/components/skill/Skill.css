@@ -1,0 +1,42 @@
+.skill {
+    margin-top: 72px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.skill__cards {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.card__skill {
+    flex: calc(20% - 12px);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    padding: 18px;
+    border: 1px solid rgba(35, 40, 56, 1);
+    border-radius: 16px;
+    background: rgba(20, 23, 34, 1);
+}
+
+@media (max-width: 768px) {
+    .card__skill {
+        flex: calc(50% - 8px);
+    }
+}
+
+@media (max-width: 375px) {
+    .skill__cards {
+        flex-direction: column;
+    }
+
+    .card__skill {
+        flex: 1 1 auto;
+    }
+}
