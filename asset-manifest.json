@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/portfolio/static/css/main.6faaf3f1.css",
+    "main.js": "/portfolio/static/js/main.4ee79602.js",
+    "static/media/roboschool.png": "/portfolio/static/media/roboschool.c0be575fe13e1d2bb80d.png",
+    "static/media/kmarketer.png": "/portfolio/static/media/kmarketer.de3b90677cf900a2a9b5.png",
+    "static/media/todoapp.png": "/portfolio/static/media/todoapp.04208242e97925531586.png",
+    "static/media/figma.svg": "/portfolio/static/media/figma.d2ff47b8987632492959bb12f64517e2.svg",
+    "static/media/css.svg": "/portfolio/static/media/css.b2a3c1d81891842dece88293b69d9f85.svg",
+    "static/media/javascript.svg": "/portfolio/static/media/javascript.01f35add14c928db95883ca789188c46.svg",
+    "static/media/responsive.svg": "/portfolio/static/media/responsive.309fc1e0d518542c639cb77d8d3abc8d.svg",
+    "static/media/tg.svg": "/portfolio/static/media/tg.a8c7942100aba7679e359bb0224c0584.svg",
+    "static/media/github.svg": "/portfolio/static/media/github.821e7ced81a6ce47af9ca4696ac95ff5.svg",
+    "static/media/react.svg": "/portfolio/static/media/react.5ea351919b31f5a3954c8785cf3b4b43.svg",
+    "static/media/git.svg": "/portfolio/static/media/git.69d6bf4bdbd5f7e9f397b1bece10862f.svg",
+    "static/media/mail.svg": "/portfolio/static/media/mail.c150193a370f6f4ff2da028cf8c8c748.svg",
+    "index.html": "/portfolio/index.html",
+    "static/media/html.svg": "/portfolio/static/media/html.3a1445e915de7566a4b0f980de7f9812.svg",
+    "main.6faaf3f1.css.map": "/portfolio/static/css/main.6faaf3f1.css.map",
+    "main.4ee79602.js.map": "/portfolio/static/js/main.4ee79602.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6faaf3f1.css",
+    "static/js/main.4ee79602.js"
+  ]
+}
