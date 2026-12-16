@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.aa81e66d.css",
-    "main.js": "/portfolio/static/js/main.9e040e30.js",
+    "main.css": "/portfolio/static/css/main.73b0febc.css",
+    "main.js": "/portfolio/static/js/main.e8ef4479.js",
     "static/media/roboschool.png": "/portfolio/static/media/roboschool.c0be575fe13e1d2bb80d.png",
     "static/media/kmarketer.png": "/portfolio/static/media/kmarketer.de3b90677cf900a2a9b5.png",
     "static/media/todoapp.png": "/portfolio/static/media/todoapp.04208242e97925531586.png",
@@ -16,11 +16,11 @@
     "static/media/mail.svg": "/portfolio/static/media/mail.c150193a370f6f4ff2da028cf8c8c748.svg",
     "index.html": "/portfolio/index.html",
     "static/media/html.svg": "/portfolio/static/media/html.3a1445e915de7566a4b0f980de7f9812.svg",
-    "main.aa81e66d.css.map": "/portfolio/static/css/main.aa81e66d.css.map",
-    "main.9e040e30.js.map": "/portfolio/static/js/main.9e040e30.js.map"
+    "main.73b0febc.css.map": "/portfolio/static/css/main.73b0febc.css.map",
+    "main.e8ef4479.js.map": "/portfolio/static/js/main.e8ef4479.js.map"
   },
   "entrypoints": [
-    "static/css/main.aa81e66d.css",
-    "static/js/main.9e040e30.js"
+    "static/css/main.73b0febc.css",
+    "static/js/main.e8ef4479.js"
   ]
 }
