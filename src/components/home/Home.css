@@ -5,11 +5,13 @@
 .home__left {
     width: 100%;
     max-width: 528px;
+    min-width: 0;
 }
 
 .home__right {
     width: 100%;
     max-width: 530px;
+    min-width: 0;
 }
 
 .home__left span {
@@ -183,7 +185,23 @@
     }
 }
 
-@media (max-width: 380px) {
+@media (min-width: 769px) and (max-width: 980px) {
+    .home .section {
+        flex-direction: column;
+        gap: 48px;
+    }
+
+    .home__left,
+    .home__right {
+        max-width: 700px;
+    }
+
+    .home__right {
+        width: 100%;
+    }
+}
+
+@media (max-width: 430px) {
     .home {
         margin-top: 32px;
     }

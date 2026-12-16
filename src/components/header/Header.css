@@ -141,7 +141,7 @@
     }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 430px) {
     .header__nav {
         gap: 16px;
     }

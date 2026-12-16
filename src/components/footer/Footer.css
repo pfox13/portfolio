@@ -7,7 +7,7 @@
     color: #9AA1B2;
 }
 
-@media (max-width: 380px) {
+@media (max-width: 430px) {
     .footer {
         padding-top: 56px;
     }

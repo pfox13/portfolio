@@ -14,6 +14,7 @@
 
 .projects__cards .card {
     padding: 20px;
+    min-width: 0;
 }
 
 .projects__cards .card img {
@@ -25,7 +26,7 @@
 
 .projects__cards .card h3 {
     font-size: 18px;
-    margin-bottom: 14px;
+    margin: 16px 0 14px;
 }
 
 .projects__cards .card__content p {
@@ -95,11 +96,11 @@
     }
 
     .projects__cards .card h3 {
-        margin-top: 0;
+        margin-top: 16px;
     }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 430px) {
     .projects__cards .card {
         display: block;
     }

@@ -15,7 +15,8 @@
 }
 
 .card {
-    flex: 1;
+    flex: 1 1 280px;
+    min-width: 0;
     border: 1px solid rgba(35, 40, 56, 1);
     border-radius: 18px;
     background: rgba(20, 23, 34, 1);
@@ -50,7 +51,7 @@
     }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 430px) {
     .about,
     .skill,
     .projects,

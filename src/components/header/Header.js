@@ -11,9 +11,23 @@ export default function Header() {
 
         const previousOverflow = document.body.style.overflow;
         document.body.style.overflow = "hidden";
+        const closeOnDesktop = () => {
+            if (window.innerWidth > 768) {
+                setIsMenuOpen(false);
+            }
+        };
+        const closeOnEscape = (event) => {
+            if (event.key === "Escape") {
+                setIsMenuOpen(false);
+            }
+        };
 
+        window.addEventListener("resize", closeOnDesktop);
+        window.addEventListener("keydown", closeOnEscape);
         return () => {
             document.body.style.overflow = previousOverflow;
+            window.removeEventListener("resize", closeOnDesktop);
+            window.removeEventListener("keydown", closeOnEscape);
         };
     }, [isMenuOpen]);
 

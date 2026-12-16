@@ -12,7 +12,7 @@ export default function Contact() {
                     <p>Открыт к стажировкам, интересным задачам и сотрудничеству</p>
                 </div>
                 <div className="contact__content">
-                    <a href="">Написать мне</a>
+                    <a href="mailto:horevpavel25@gmail.com">Написать мне</a>
                     <div className="contact__socials">
                         <a href="https://github.com/pfox13" target='_blank' rel="noopener noreferrer"><img src={github} alt="" /> GitHub</a>
                         <a href="https://t.me/pavel_horev" target='_blank' rel="noopener noreferrer"><img src={tg} alt="" /> Telegram</a>

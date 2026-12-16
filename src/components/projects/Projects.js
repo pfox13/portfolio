@@ -32,7 +32,7 @@ export default function Projects() {
                         <h3>Robo School</h3>
                         <div className="card__content">
                             <p>Robo School — учреждение для формирования кадрового педагогического резерва в сфере робототехники</p>
-                            <span>React</span> <span>CSS</span> <span>JavaScript</span>
+                            <span>React</span> <span>CSS</span> 
                             <div className="card__content-actions">
                                 <a href="https://pfox13.github.io/robo_school/" target="_blank" rel="noopener noreferrer">Live Demo</a> <a href="https://github.com/pfox13/robo_school" target="_blank" rel="noopener noreferrer">GitHub</a>
                             </div>
