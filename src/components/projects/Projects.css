@@ -99,7 +99,7 @@
     }
 }
 
-@media (max-width: 375px) {
+@media (max-width: 380px) {
     .projects__cards .card {
         display: block;
     }

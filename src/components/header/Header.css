@@ -63,20 +63,6 @@
 }
 
 @media (max-width: 768px) {
-    .header__nav {
-        gap: 16px;
-    }
-
-    .header__list {
-        gap: 16px;
-    }
-
-    .header__nav a {
-        font-size: 13px;
-    }
-}
-
-@media (max-width: 375px) {
     .header {
         padding: 20px 0;
     }
@@ -155,3 +141,16 @@
     }
 }
 
+@media (max-width: 380px) {
+    .header__nav {
+        gap: 16px;
+    }
+
+    .header__list {
+        gap: 16px;
+    }
+
+    .header__nav a {
+        font-size: 13px;
+    }
+}

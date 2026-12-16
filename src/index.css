@@ -60,7 +60,7 @@ a {
   }
 }
 
-@media (max-width: 375px) {
+@media (max-width: 380px) {
   .wrap {
     width: calc(100% - 40px);
   }
