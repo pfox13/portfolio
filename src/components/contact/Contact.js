@@ -3,7 +3,7 @@ import github from "../skill/img/github.svg";
 import tg from "./img/tg.svg";
 import mail from "./img/mail.svg";
 
-export default function Contact() {
+export default function Contact({ onOpenModal }) {
     return (
         <div className="contact" id='contact'>
             <div className="wrap">
@@ -12,7 +12,7 @@ export default function Contact() {
                     <p>Открыт к стажировкам, интересным задачам и сотрудничеству</p>
                 </div>
                 <div className="contact__content">
-                    <a href="mailto:horevpavel25@gmail.com">Написать мне</a>
+                    <button type="button" onClick={onOpenModal}>Написать мне</button>
                     <div className="contact__socials">
                         <a href="https://github.com/pfox13" target='_blank' rel="noopener noreferrer"><img src={github} alt="" /> GitHub</a>
                         <a href="https://t.me/pavel_horev" target='_blank' rel="noopener noreferrer"><img src={tg} alt="" /> Telegram</a>

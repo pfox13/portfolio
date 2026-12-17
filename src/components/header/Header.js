@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./Header.css";
 
-export default function Header() {
+export default function Header({ onOpenModal }) {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
     useEffect(() => {
@@ -61,7 +61,13 @@ export default function Header() {
                             <li><a href="#projects" onClick={closeMenu}>Проекты</a></li>
                             <li><a href="#contact" onClick={closeMenu}>Контакты</a></li>
                         </ul>
-                        <a href="#contact" className="header__cta">Связаться</a>
+                        <button
+                            className="header__cta"
+                            type="button"
+                            onClick={onOpenModal}
+                        >
+                            Связаться
+                        </button>
                     </nav>
                 </div>
             </div>

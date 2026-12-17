@@ -1,6 +1,6 @@
 import "./Home.css";
 
-export default function Home() {
+export default function Home({ onOpenModal }) {
     return (
         <div className="home" id="home">
             <div className="wrap">
@@ -11,7 +11,13 @@ export default function Home() {
                         <p>Создаю современные и удобные веб-приложения с помощью <br /> HTML, CSS, JavaScript и React.</p>
                         <div className="home__actions">
                             <a href="#projects" className="home__actions-left">Мои проекты</a>
-                            <a href="#contact" className="home__actions-right">Связаться со мной</a>
+                            <button
+                                type="button"
+                                className="home__actions-right"
+                                onClick={onOpenModal}
+                            >
+                                Связаться со мной
+                            </button>
                         </div>
                     </div>
 

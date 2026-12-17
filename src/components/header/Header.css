@@ -49,6 +49,8 @@
     border-radius: 10px;
     background: #9b7bff;
     color: #000;
+    font-size: 14px;
+    cursor: pointer;
 }
 
 .header__nav a:hover {
@@ -136,9 +138,6 @@
         background: #232838;
     }
 
-    .header__cta {
-        display: none;
-    }
 }
 
 @media (max-width: 430px) {

@@ -21,6 +21,21 @@
         transform 0.25s ease;
 }
 
+.contact__content > button {
+    margin-bottom: 22px;
+    padding: 15px 26px;
+    border: 0;
+    border-radius: 10px;
+    background: #9b7bff;
+    color: #000;
+    font: inherit;
+    cursor: pointer;
+    transition:
+        color 0.25s ease,
+        background-color 0.25s ease,
+        transform 0.25s ease;
+}
+
 .contact__socials {
     display: flex;
 }
@@ -41,7 +56,8 @@
         transform 0.25s ease;
 }
 
-.contact__content a:hover {
+.contact__content a:hover,
+.contact__content > button:hover {
     background: #6c56b2;
     color: #fff;
     transform: translateY(2px);
